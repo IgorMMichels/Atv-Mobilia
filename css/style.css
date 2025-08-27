@@ -1,0 +1,202 @@
+:root {
+  --main-bg-color: brown;
+  font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color: #0d0e43;
+}
+
+/*====================================================================
+Header
+======================================================================*/
+
+header {
+  padding: 1vw 10vw;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+header a.pagAtual {
+  color: #fb2e86;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav ul {
+  display: flex;
+}
+
+header li {
+  margin: 1rem;
+  text-align: center;
+}
+
+/*====================================================================
+Banner
+======================================================================*/
+
+.banner {
+  display: flex;
+  background-color: #f2f0ff;
+  padding: 3vw 10vw 3vw 10vw;
+}
+
+.text {
+  padding-right: 15%;
+}
+
+.banner p {
+  color: #fb2e86;
+  font-weight: bold;
+  margin: 5rem 5rem 1rem 5rem;
+}
+
+.banner h2 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0rem 5rem 0rem 5rem;
+}
+
+.banner h3 {
+  color: #8a8fb9;
+  margin: 1.5rem 5rem 0rem 5rem;
+}
+
+.banner button {
+  background-color: #fb2e86;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100px;
+  margin: 3rem 5rem 0rem 5rem;
+  transition: all 0.3s ease;
+}
+
+.banner button:hover {
+  transform: translateY(-2px);
+}
+
+.banner a {
+  font-size: 0.8rem;
+  color: white;
+}
+
+.banner div.img {
+  width: 40%;
+  margin-left: 10%;
+}
+
+/*====================================================================
+Products
+======================================================================*/
+
+.products {
+  padding: 3vw 10vw 3vw 10vw;
+}
+
+.products ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.products li {
+  width: 30%;
+}
+
+.products li img {
+  background-color: #f7f7f7;
+}
+
+.products h2 {
+  margin: 5vw 5vw 5vw 0vw;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.products p {
+  font-size: 1rem;
+  color: #23267D;
+}
+
+/*====================================================================
+Invite
+======================================================================*/
+
+.invite {
+  padding: 7vw 10vw 7vw 10vw;
+  background: url(/Atv-Mobilia/src/images/back-section-update.png);
+  text-align: center;
+}
+
+.invite h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #151875;
+  margin-bottom: 3rem;
+  line-height: 3.5rem;
+}
+
+.invite button {
+  background-color: #fb2e86;
+  padding: 15px;
+  border-radius: 5px;
+  width: 200px;
+  transition: all 0.3s ease;
+}
+
+.invite button:hover {
+  transform: translateY(-3px);
+}
+
+.invite a {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/*====================================================================
+Footer
+======================================================================*/
+
+footer {
+  padding: 3vw 20vw;
+  background-color: #eeeffb;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer p {
+  color: #8a8fb9;
+  margin: 0.5rem 0rem 0.5rem 0rem;
+}
+
+footer a {
+  color: #8a8fb9;
+}
+
+footer h2 {
+  font-weight: bold;
+  font-size: 2.3rem;
+}
+
+footer h3 {
+  font-weight: bold;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+footer li {
+  margin: 1rem 0rem 1rem 0rem;
+}
